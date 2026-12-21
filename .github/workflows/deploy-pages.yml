@@ -23,6 +23,17 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Restore binary cover images
+        run: |
+          mkdir -p covers
+          for f in covers-src/*.b64; do
+            out="covers/$(basename "$f" .b64)"
+            base64 -d "$f" > "$out"
+          done
+          rm -rf covers-src
+          ls -l covers
+          file covers/*.jpg
+          sha256sum covers/*.jpg
       - name: Setup Pages
         uses: actions/configure-pages@v5
         with:

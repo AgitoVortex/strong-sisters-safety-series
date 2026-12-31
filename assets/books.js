@@ -18,7 +18,7 @@ window.STRONG_SISTERS_BOOKS = [
     descriptionEs:
       "Un libro ilustrado tierno y empoderador sobre seguridad corporal, consentimiento y límites personales. Mica y Emi aprenden que su cuerpo les pertenece. Practican usar una voz fuerte, notar las sensaciones de “oh-oh” y contárselo a un adulto de confianza.",
     kindleUrl: "https://www.amazon.com/dp/B0HPJNR3PJ",
-    paperbackUrl: null,
+    paperbackUrl: "https://www.amazon.com/dp/B0HY69F6V3",
     youtubeId: "_-0UHu5s9OM",
     youtubeUrl: "https://youtu.be/_-0UHu5s9OM",
     youtubeTitle:
@@ -79,7 +79,7 @@ window.STRONG_SISTERS_BOOKS = [
     descriptionEs:
       "Mica y Emi nombran a los adultos de confianza de su círculo de seguridad: las personas a quienes pueden acudir en busca de ayuda, consuelo y cuidado.",
     kindleUrl: "https://www.amazon.com/dp/B0HY1FGH84",
-    paperbackUrl: null,
+    paperbackUrl: "https://www.amazon.com/dp/B0HY6CYS7Z",
     youtubeId: null,
     youtubeUrl: null,
     youtubeTitle: null,

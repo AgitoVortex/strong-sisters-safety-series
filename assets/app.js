@@ -37,7 +37,7 @@
       booksKicker: "The complete series",
       booksTitle: "All 10 Strong Sisters books",
       booksLead:
-        "Tap a cover to open the story details. Books 1–4 are available on Amazon now. Book 1 and Book 4 are Kindle editions; paperbacks for those titles are coming soon. Books 2 and 3 are available as Kindle and paperback. Books 5–10 roll out on Amazon through February 2027.",
+        "Tap a cover to open the story details. Books 1–4 are available on Amazon now. Each one is available as a Kindle eBook and a paperback. Books 5–10 roll out on Amazon through February 2027.",
       filterAll: "All Books",
       filterEveryday: "Everyday & Body Safety",
       filterOut: "Out & About",
@@ -109,7 +109,7 @@
       booksKicker: "La serie completa",
       booksTitle: "Los 10 libros de Strong Sisters",
       booksLead:
-        "Toca una portada para ver los detalles. Los libros 1–4 ya están en Amazon. Los libros 1 y 4 están en Kindle; las ediciones de bolsillo de esos títulos llegarán pronto. Los libros 2 y 3 están disponibles en Kindle y de bolsillo. Los libros 5–10 salen en Amazon hasta febrero de 2027.",
+        "Toca una portada para ver los detalles. Los libros 1–4 ya están en Amazon. Cada uno está disponible en Kindle y en edición de bolsillo. Los libros 5–10 salen en Amazon hasta febrero de 2027.",
       filterAll: "Todos los libros",
       filterEveryday: "Seguridad diaria y corporal",
       filterOut: "Fuera de casa",

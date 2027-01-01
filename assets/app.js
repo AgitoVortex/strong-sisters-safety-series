@@ -79,6 +79,7 @@
       footerCredit: "Strong Sisters Safety Series · By Armando Tosado",
       footerYoutube: "YouTube channel",
       footerAmazon: "Buy books on Amazon",
+      footerPrivacy: "Privacy",
       emptyFilter: "No books match this topic yet.",
     },
     es: {
@@ -151,6 +152,7 @@
       footerCredit: "Strong Sisters Safety Series · Por Armando Tosado",
       footerYoutube: "Canal de YouTube",
       footerAmazon: "Comprar libros en Amazon",
+      footerPrivacy: "Privacidad",
       emptyFilter: "Aún no hay libros en este tema.",
     },
   };

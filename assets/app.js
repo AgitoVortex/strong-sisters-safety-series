@@ -15,6 +15,7 @@
       navBooks: "Books",
       navSpanish: "Español",
       navPromise: "Promise",
+      navPack: "Free coloring pack",
       langLabel: "Language",
       badge: "Strong Sisters Safety Series · Ages 3–7 · By Armando Tosado",
       heroTitle: "You've Got This! Read-Alongs, Books & Family Safety Guides",
@@ -79,7 +80,11 @@
       footerCredit: "Strong Sisters Safety Series · By Armando Tosado",
       footerYoutube: "YouTube channel",
       footerAmazon: "Buy books on Amazon",
+      footerPack: "Free coloring pack",
       footerPrivacy: "Privacy",
+      packTitle: "Free coloring pack for parents",
+      packBody:
+        "Get 4 printable Mica & Emi coloring pages and new-book news. Parents only, and we never collect anything about your kids.",
       emptyFilter: "No books match this topic yet.",
     },
     es: {
@@ -88,6 +93,7 @@
       navBooks: "Libros",
       navSpanish: "Español",
       navPromise: "Promesa",
+      navPack: "Pack para colorear",
       langLabel: "Idioma",
       badge: "Strong Sisters Safety Series · Edades 3–7 · Por Armando Tosado",
       heroTitle: "¡Tú puedes! Lecturas, libros y guías de seguridad familiar",
@@ -152,7 +158,11 @@
       footerCredit: "Strong Sisters Safety Series · Por Armando Tosado",
       footerYoutube: "Canal de YouTube",
       footerAmazon: "Comprar libros en Amazon",
+      footerPack: "Pack para colorear",
       footerPrivacy: "Privacidad",
+      packTitle: "Pack gratis para colorear, para familias",
+      packBody:
+        "Reciban 4 páginas para colorear de Mica y Emi y noticias de libros nuevos. Solo para madres, padres y cuidadores, y nunca recopilamos nada sobre sus hijos.",
       emptyFilter: "Aún no hay libros en este tema.",
     },
   };

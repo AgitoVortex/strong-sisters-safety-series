@@ -38,7 +38,7 @@
       booksKicker: "The complete series",
       booksTitle: "All 10 Strong Sisters books",
       booksLead:
-        "Tap a cover to open the story details. Books 1–4 are available on Amazon now. Each one is available as a Kindle eBook and a paperback. Books 5–10 roll out on Amazon through February 2027.",
+        "Tap a cover to open the story details. Books 1–5 are available on Amazon now. Books 1–4 are available as a Kindle eBook and a paperback. Book 5 is Kindle only. Books 6–10 roll out on Amazon through February 2027.",
       filterAll: "All Books",
       filterEveryday: "Everyday & Body Safety",
       filterOut: "Out & About",
@@ -47,6 +47,7 @@
       bookLabel: "Book",
       liveKindle: "Kindle on Amazon",
       livePaperback: "Paperback on Amazon",
+      kindleOnly: "Kindle only",
       comingPaperback: "Paperback coming soon",
       comingAmazon: "Coming Soon on Amazon",
       openKindle: "Get Kindle on Amazon",
@@ -116,7 +117,7 @@
       booksKicker: "La serie completa",
       booksTitle: "Los 10 libros de Strong Sisters",
       booksLead:
-        "Toca una portada para ver los detalles. Los libros 1–4 ya están en Amazon. Cada uno está disponible en Kindle y en edición de bolsillo. Los libros 5–10 salen en Amazon hasta febrero de 2027.",
+        "Toca una portada para ver los detalles. Los libros 1–5 ya están en Amazon. Los libros 1–4 están disponibles en Kindle y en edición de bolsillo. El libro 5 está solo en Kindle. Los libros 6–10 salen en Amazon hasta febrero de 2027.",
       filterAll: "Todos los libros",
       filterEveryday: "Seguridad diaria y corporal",
       filterOut: "Fuera de casa",
@@ -125,6 +126,7 @@
       bookLabel: "Libro",
       liveKindle: "Kindle en Amazon",
       livePaperback: "Libro de bolsillo en Amazon",
+      kindleOnly: "Solo Kindle",
       comingPaperback: "Edición de bolsillo próximamente",
       comingAmazon: "Próximamente en Amazon",
       openKindle: "Consigue el Kindle en Amazon",
@@ -217,7 +219,7 @@
     if (book.paperbackUrl) {
       chips.push(`<span class="chip chip-live">${t("livePaperback")}</span>`);
     } else if (book.kindleUrl) {
-      chips.push(`<span class="chip">${t("comingPaperback")}</span>`);
+      chips.push(`<span class="chip">${t("kindleOnly")}</span>`);
     }
     return chips.join("");
   }
@@ -309,7 +311,7 @@
         `<a class="btn btn-primary" href="${book.paperbackUrl}" target="_blank" rel="noopener noreferrer">${t("openPaperback")}</a>`
       );
     } else if (book.kindleUrl) {
-      actions.push(`<span class="chip">${t("comingPaperback")}</span>`);
+      actions.push(`<span class="chip">${t("kindleOnly")}</span>`);
     }
     if (!isLive(book)) {
       actions.push(`<span class="chip">${t("comingAmazon")}</span>`);

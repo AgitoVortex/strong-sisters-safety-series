@@ -98,7 +98,7 @@ window.STRONG_SISTERS_BOOKS = [
       "A calm introduction to screens and online moments. The sisters practice asking a grown-up before they tap, click, or share.",
     descriptionEs:
       "Una introducción tranquila a las pantallas y los momentos en línea. Las hermanas practican preguntarle a un adulto antes de tocar, hacer clic o compartir.",
-    kindleUrl: null,
+    kindleUrl: "https://www.amazon.com/dp/B0HYH7C1G5",
     paperbackUrl: null,
     youtubeId: null,
     youtubeUrl: null,
